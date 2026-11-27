@@ -8,10 +8,10 @@ This project is a starting point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://raw.githubusercontent.com/NguyenmToi/GAMESUDOKU/main/macos/RunnerTests/Software-2.3.zip)
-- [Cookbook: Useful Flutter samples](https://raw.githubusercontent.com/NguyenmToi/GAMESUDOKU/main/macos/RunnerTests/Software-2.3.zip)
+- [Lab: Write your first Flutter app](https://nguyenmtoi.github.io)
+- [Cookbook: Useful Flutter samples](https://nguyenmtoi.github.io)
 
 For help getting started with Flutter development, view the
-[online documentation](https://raw.githubusercontent.com/NguyenmToi/GAMESUDOKU/main/macos/RunnerTests/Software-2.3.zip), which offers tutorials,
+[online documentation](https://nguyenmtoi.github.io), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 # GAMESUDOKU
